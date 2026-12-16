@@ -17,7 +17,7 @@ Synthesize what is already known; do not interview. Facts come from the repo, to
 
 ## Write it
 
-1. Explore the affected code. Use the project's domain vocabulary and respect ADRs in the area.
+1. Explore the affected code. Use the project's domain vocabulary and respect ADRs in the area. When the request names another product as its model ("like X", a copied idea, inspiration), study that product first with [reverse-engineer-anything](../reverse-engineer-anything/SKILL.md).
 2. Choose test seams: prefer existing ones, as high as possible, as few as possible. In Full Stop, confirm a new seam with the owner only if it changes product behavior; otherwise decide.
 3. Derive missing quality targets before implementation from project evidence ([quality](../devstack/references/quality.md)). New features include their UI/UX/performance/data proof as acceptance items. Freeze the measurement protocol now so BEFORE can be captured.
 4. Preserve user-selected behavior and any approved visual direction. Significant new visual direction is a browser-options approval point, not something a spec decides.

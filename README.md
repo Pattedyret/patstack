@@ -36,7 +36,7 @@ Each row is an actual `skills/<name>/SKILL.md` folder with its own workflow. Inv
 | [grilling](skills/grilling/SKILL.md) | “Grill me on this plan” | Asks one numbered batch of meaningful decision questions, each with a recommended answer. |
 | [workflow-eval](skills/workflow-eval/SKILL.md) | “Evaluate this workflow” | Runs bounded, blinded comparisons of pinned versions on representative scenarios. |
 | [create-test-recipes](skills/create-test-recipes/SKILL.md) | “Make testing repeatable” | Creates project-local Launch / Doctor / Run / Evidence / Cleanup recipes. |
-| [reverse-engineer-anything](skills/reverse-engineer-anything/SKILL.md) | “Explain this shipped artifact” | Investigates artifacts and observed runtime behavior with REA. |
+| [reverse-engineer-anything](skills/reverse-engineer-anything/SKILL.md) | “Make something like this site” | Studies a website, app or shipped artifact with REA: to reverse engineer it, copy an idea, build something similar or take inspiration. |
 
 The [private KPI recorder](monitoring/devstack/README.md) is a separate standard-library Python package with a lifecycle audit hook, installer and tests. Native frontend-design, Computer Use, and optional app-owned Chirp/Xirp aliases remain external dependencies; their proprietary or owner-managed payloads are not copied here.
 

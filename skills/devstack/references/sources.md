@@ -18,7 +18,7 @@ DevStack routes; each module owns one procedure. Common references stay in `devs
 | retro / workflow-eval | Proportionate retro and promotion contract; blinded evaluation | Upstream 1.0 retro; Matt Pocock retro; pstack eval playbook |
 | grilling | Human-only decision interview | Earlier local grilling (Matt Pocock origin), sanitized |
 | create-test-recipes | Project verification packs | Poteto pstack, MIT ([provenance](../../create-test-recipes/PROVENANCE.md)) |
-| reverse-engineer-anything | REA artifact/runtime analysis | Existing REA skill, unchanged |
+| reverse-engineer-anything | REA artifact/runtime analysis; studying an existing product as a model | Existing REA skill (MIT, [provenance](../../reverse-engineer-anything/PROVENANCE.json)); trigger, website routes and the learning section are ours |
 
 Native frontend-design and computer-use remain provider-owned dependencies; this package does not redistribute their caches.
 

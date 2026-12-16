@@ -14,7 +14,7 @@ Original author credit: the original author, upstream revision `cf51380af2e2d132
 |---|---|---|
 | `skills/create-test-recipes/` | Adapted from Lauren Tan (Poteto), pstack `create-verification-skill`, [`cursor/plugins` at `c49b37a2c0e7bede60a71ad7322e3f12c337a3da`](https://github.com/cursor/plugins/tree/c49b37a2c0e7bede60a71ad7322e3f12c337a3da/pstack/skills/create-verification-skill) | MIT, notice retained in [`skills/create-test-recipes/LICENSE`](skills/create-test-recipes/LICENSE); see [`PROVENANCE.md`](skills/create-test-recipes/PROVENANCE.md) and [`source.json`](skills/create-test-recipes/source.json) |
 | `skills/ponytail/` | Adapted from [Dietrich Gebert's Ponytail](https://github.com/DietrichGebert/ponytail) | MIT; upstream notice in [`LICENSE.txt`](skills/ponytail/LICENSE.txt) and origin in [`PROVENANCE.json`](skills/ponytail/PROVENANCE.json) |
-| `skills/reverse-engineer-anything/` | Earlier revision of the REA skill from [morluto/rea](https://github.com/morluto/rea) (`.agents/skills/reverse-engineer-anything/`) | MIT; upstream notice in [`LICENSE`](skills/reverse-engineer-anything/LICENSE) and origin in [`PROVENANCE.json`](skills/reverse-engineer-anything/PROVENANCE.json) |
+| `skills/reverse-engineer-anything/` | Adapted from an earlier revision of the REA skill from [morluto/rea](https://github.com/morluto/rea) (`.agents/skills/reverse-engineer-anything/`) | MIT; upstream notice in [`LICENSE`](skills/reverse-engineer-anything/LICENSE) and origin in [`PROVENANCE.json`](skills/reverse-engineer-anything/PROVENANCE.json) |
 
 ## Design sources (read, not copied)
 

@@ -38,6 +38,8 @@ Research, check prior tasks and test assumptions where useful, then make and rec
 
 ## Route the work
 
+**Another product as the model is studied first, on every row.** When the request wants to copy an idea, make something similar or take inspiration from an existing product, run [reverse-engineer-anything](../reverse-engineer-anything/SKILL.md) on that product before proposing or building our version, tiny edits included. Match the depth to the request: one look settles a colour. Then take the row that fits. Our own code as the model is ordinary source reading, and studying a product gives no go to build.
+
 | Task shape | Modules, in order | Notes |
 |---|---|---|
 | Tiny edit (copy, colour, small layout) | [ponytail](../ponytail/SKILL.md) → [implement](../implement/SKILL.md) direct → [review](../review/SKILL.md) R1 → [verify](../verify/SKILL.md) focused → file-pr/babysit-pr where the repo delivers through PRs → endpoint | No spec, subtickets, Council or benchmark matrix. Required repo checks still run. |
@@ -50,7 +52,7 @@ Research, check prior tasks and test assumptions where useful, then make and rec
 | Failure at PR or live layer | implement Repair → review incremental → verify → babysit-pr | Same history and clock. |
 | Choice only the owner can make | [grilling](../grilling/SKILL.md) | Facts are never the owner's question. |
 | Missing/stale test recipe | [create-test-recipes](../create-test-recipes/SKILL.md) | Not for working coverage. |
-| Shipped artifact/runtime analysis | [reverse-engineer-anything](../reverse-engineer-anything/SKILL.md) | Not for ordinary source reading. |
+| Reverse engineering, shipped artifact/runtime analysis | [reverse-engineer-anything](../reverse-engineer-anything/SKILL.md) | Not for ordinary source reading. |
 | Endpoint reached | [retro](../retro/SKILL.md), proportionate | [workflow-eval](../workflow-eval/SKILL.md) only when a workflow change needs it. A project pack that declares a retro write-back step adds that step; follow its procedure and required proof nodes. |
 
 Load a module when its step starts; do not preload every module. Take the earliest valid row when shapes overlap, and re-route if risk, scope or evidence changes.

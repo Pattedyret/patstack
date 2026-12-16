@@ -15,6 +15,7 @@
   ],
   "changes": [
     "The local SKILL.md and six references are an earlier upstream revision of this skill (metadata version 37); the commit above (version 60) is where the MIT license was verified and the notice copied.",
-    "Upstream's later environments.md reference and AgentEnv description are not included in this copy."
+    "Upstream's later environments.md reference and AgentEnv description are not included in this copy.",
+    "Local SKILL.md edits: the description and introduction also cover copying an idea, building something similar and taking inspiration; added the 'Learn from an existing product' section and two website target routes."
   ]
 }
