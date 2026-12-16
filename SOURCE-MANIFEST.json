@@ -36,8 +36,8 @@
     },
     {
       "path": "skills/to-spec/SKILL.md",
-      "source_sha256": "ddd7decbccf2d761742062ab5390423bd3bd17ce7eb33d493dbd276f1f5647e0",
-      "published_sha256": "ddd7decbccf2d761742062ab5390423bd3bd17ce7eb33d493dbd276f1f5647e0",
+      "source_sha256": "0192bb9733e8ad6915e213505d0f86235e3c27a1a24be75ed3660d9e765977cf",
+      "published_sha256": "0192bb9733e8ad6915e213505d0f86235e3c27a1a24be75ed3660d9e765977cf",
       "sanitized": false
     },
     {
@@ -126,14 +126,14 @@
     },
     {
       "path": "skills/reverse-engineer-anything/SKILL.md",
-      "source_sha256": "46b495fe6459c283c1432294ebe67799a54391cd2ded197ee7df3f8ac0a8ac8f",
-      "published_sha256": "46b495fe6459c283c1432294ebe67799a54391cd2ded197ee7df3f8ac0a8ac8f",
+      "source_sha256": "ece27db029940f966dcfd8ba718bf8afbfbdd1533ec8c6753c1430a1dc39ef4a",
+      "published_sha256": "ece27db029940f966dcfd8ba718bf8afbfbdd1533ec8c6753c1430a1dc39ef4a",
       "sanitized": false
     },
     {
       "path": "skills/devstack/SKILL.md",
-      "source_sha256": "c5bfac272c8ca6ef84cc828382061a239df673d64610b0a12ca00065959f652e",
-      "published_sha256": "c5bfac272c8ca6ef84cc828382061a239df673d64610b0a12ca00065959f652e",
+      "source_sha256": "739367c818a4f08f79e90b5955802059e35e4f716a69b3babe9e3bac5e65d994",
+      "published_sha256": "739367c818a4f08f79e90b5955802059e35e4f716a69b3babe9e3bac5e65d994",
       "sanitized": false
     },
     {
@@ -192,8 +192,8 @@
     },
     {
       "path": "skills/devstack/references/sources.md",
-      "source_sha256": "528b3e606af5084d3e3d6cfb802ba54d2c2767da9de08fac0f2a78a85e9fe053",
-      "published_sha256": "528b3e606af5084d3e3d6cfb802ba54d2c2767da9de08fac0f2a78a85e9fe053",
+      "source_sha256": "45be76ceed8dabc14c6274157b9b15cf1d7680573eafc47bba58b745625ec6f3",
+      "published_sha256": "45be76ceed8dabc14c6274157b9b15cf1d7680573eafc47bba58b745625ec6f3",
       "sanitized": false
     },
     {
@@ -246,8 +246,8 @@
     },
     {
       "path": "skills/reverse-engineer-anything/PROVENANCE.json",
-      "source_sha256": "72aaf629f99d6421b995728993b67d825a7a85a4f6ec27da0504d3a8a79a1b98",
-      "published_sha256": "72aaf629f99d6421b995728993b67d825a7a85a4f6ec27da0504d3a8a79a1b98",
+      "source_sha256": "8d70a1e5916886347069148e537d817a6fa31f394ec8fdb03df4060c401153ec",
+      "published_sha256": "8d70a1e5916886347069148e537d817a6fa31f394ec8fdb03df4060c401153ec",
       "sanitized": false
     },
     {

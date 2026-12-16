@@ -15,6 +15,10 @@ Questions, discussion, research and ordinary writing stay assessments: answer th
 
 Keep actual model identity: role names supply neither models nor tools. Current user instructions and higher client rules control. Preserve the actual project's AGENTS.md, DEPLOY.md, environment, API arm and retained approvals.
 
+## Another product as the model
+
+When the request is to reverse engineer something, copy an idea, make something similar to an existing website, app or product, or take inspiration from one, read and follow the `reverse-engineer-anything` skill on that product first, before sparring, planning, proposing or building. This also holds in a casual chat. Our own code as the model needs no REA.
+
 ## One workflow
 
 For a designated development task, Full Send/Full Stop, or continued implementation/PR/delivery, read `<DEVSTACK>/skills/devstack/SKILL.md` and only the named skills/common references needed for its current phase. DevStack coordinates real individually callable workflow skills; explicit standalone use retains the existing task and permission boundaries. A designated task includes a concrete request to change code, configuration or an agreed deliverable (for example, “fix X”); the literal word TASK is not required. Discussion, research and casual testing stay unticketed until the owner requests such work. Session starts create no development work or ticket; ticketing is reference numbering only.

@@ -1,6 +1,6 @@
 ---
 name: reverse-engineer-anything
-description: Reverse engineer native, managed, Electron/JavaScript, packaged, firmware, and browser targets with REA. Use shipped-artifact or requested runtime evidence to explain features, compare versions, decompile code, or guide a reconstruction. Skip REA for ordinary source-repository architecture analysis.
+description: Study an existing product with REA to reverse engineer it, copy or adapt an idea from it, build something similar, or take inspiration from it. Use whenever the user wants something reverse engineered or points at a website, app or other product as a model (make it like X, copy how X does this, something similar to X, inspired by X, how did X build this), before proposing or building our version. Also use to explain features, compare versions, decompile code or guide a reconstruction from shipped-artifact or runtime evidence. Covers websites and browser targets, native, managed, Electron/JavaScript, Android, packaged and firmware targets. Skip REA for ordinary source-repository architecture analysis, including when the model is our own code.
 metadata:
   version: "37"
   tool_count: 170
@@ -10,9 +10,38 @@ metadata:
 
 Use REA when a claim depends on a shipped binary or package, decompilation,
 passive application runtime evidence, or comparison with
-behavior not established by available source. For ordinary analysis of a
+behavior not established by available source. Use it too when an existing
+product is the model for our own work: to reverse engineer it, copy an idea,
+build something similar or take inspiration. For ordinary analysis of a
 complete source repository, use normal repository tools and do not run REA
 readiness or provider commands.
+
+## Learn from an existing product
+
+When the user wants to copy an idea, make something similar or take inspiration
+from somewhere, study the source first, then propose or build.
+
+1. **Name the source and what appeals.** Take both from the request: the product,
+   and the part that matters (a flow, a layout, an interaction, a feature, a
+   technique). With no source named, suggest two or three and let the user choose.
+2. **Observe it** through the [target routes](#route-the-target-first). Match the
+   effort to the question: look and feel needs screenshots and one walk through
+   the flow; "how does it do that" needs the scripts and network requests.
+3. **Report** what it does, how it does it, what is worth taking and what we
+   should do differently, with observed and inferred kept apart.
+4. **Make our own version** with normal tools, in the project's own stack and
+   design system. Studying a product is no permission to build: the project's
+   planning and approval steps still apply.
+
+Take ideas, flows and techniques. Write our own code, text and visuals; reuse
+the source's code, copy, media or branding only when the user owns it or its
+license allows it. Use only pages and accounts the user may access, and never
+work around a login, paywall or other access control.
+
+When REA cannot read the source (a picture, a video, a description, a public
+source repository), study it with ordinary tools and say so. When REA can read
+it but is not connected, follow [connection and recovery](references/connection-and-recovery.md)
+instead of guessing from memory.
 
 ## Connect only when needed
 
@@ -61,6 +90,16 @@ explicit path or endpoint and do not need it.
 - .NET NativeAOT PE/ELF: native Ghidra analysis. Native code can yield pseudocode;
   consult the NativeAOT workflow in `references/native-and-artifacts.md` for
   optional metadata recovery and its supported host/layout boundary.
+- Website by URL, no browser open: `capture_browser_scenario` with
+  `browser.mode: "launch"` and the local Chrome or Chromium path. It opens the
+  page in a temporary profile, runs the listed actions and returns what
+  `capture` asks for (screenshot, DOM, network). If it answers
+  `Browser scenario provider is closing`, that server stays stuck: reconnect
+  REA or use the next route.
+- Website scripts, routes, endpoints and libraries: `analyze_web_bundle` on a
+  page in a Chrome started with a loopback `--remote-debugging-port` and its
+  own temporary `--user-data-dir`; select the page with `list_browser_targets`.
+  Close that Chrome afterwards.
 - User-owned browser page already open: `list_browser_targets`.
 - Retained HAR/native mitmproxy capture: `inspect_web_network_capture`. Select
   original record ordinals when useful; inspect producer fields and byte/number

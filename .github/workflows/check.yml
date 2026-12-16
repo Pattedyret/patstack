@@ -54,7 +54,8 @@ concurrency:
 jobs:
   check:
     name: check.py (Python ${{ matrix.python }})
-    runs-on: ubuntu-latest
+    # 24.04, not latest: setup-python has no Python 3.9 for Ubuntu 26.04.
+    runs-on: ubuntu-24.04
     timeout-minutes: 10
     strategy:
       fail-fast: false
